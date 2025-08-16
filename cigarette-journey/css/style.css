@@ -1,0 +1,28 @@
+/* 全局背景覆盖 */
+.bg-cover{
+  background-size: cover;
+  background-position: center;
+}
+
+/* 电脑端横向滚动 */
+@media (min-width: 768px){
+  main{
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    flex-direction: row !important;   /* 覆盖 Bootstrap 的 flex-column */
+  }
+  section{
+    flex: 0 0 100vw;                  /* 每幕占满一屏宽度 */
+    scroll-snap-align: start;
+  }
+}
+
+/* 手机端竖向滚动 */
+@media (max-width: 767.98px){
+  main{
+    scroll-snap-type: y mandatory;
+  }
+  section{
+    scroll-snap-align: start;
+  }
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>卷烟厂全流程 · 一支烟的旅程</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS 动画库 -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* 每屏高度 100vh，背景整幅覆盖 */
+    .scene{
+      min-height: 100vh;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 0 0 8px rgba(0,0,0,.6);
+    }
+
+    /* 全局放大：手机 1.125 倍，电脑 1.25 倍 */
+    body{ font-size: 1.125rem; }               /* 基准 18px */
+    @media (min-width: 992px){ body{ font-size: 1.25rem; } } /* 电脑 20px */
+
+    /* 标题再提一档 */
+    .display-1{ font-size: clamp(2.5rem, 10vw, 5rem); }
+    .display-3{ font-size: clamp(2rem, 8vw, 4rem);  }
+    .display-4{ font-size: clamp(1.75rem, 6vw, 3rem); }
+
+    /* 结尾页再放大 */
+    #top ~ section:last-child h2{ font-size: clamp(3rem, 12vw, 6rem) !important; }
+    #top ~ section:last-child p{ font-size: clamp(1.5rem, 5vw, 2.5rem) !important; }
+
+    /* 全局放大标题 & 正文 */
+    .scene h2{ font-size: clamp(2rem, 4vw, 3rem) !important; }
+    .scene p { font-size: clamp(1.125rem, 2.5vw, 1.5rem) !important; }
+  </style>
+</head>
+
+<body>
+<!-- 第1幕 封面 -->
+<section id="top" class="scene" style="background-image:url('img/0.jpeg')">
+  <div class="text-center" data-aos="zoom-in">
+    <h1 class="display-1 fw-bold">一支烟的旅程</h1>
+    <p class="lead fs-3">贵州中烟遵义卷烟厂 培训第三小组作品</p>
+  </div>
+</section>
+
+<!-- 第2幕 烟田 -->
+<section class="scene" style="background-image:url('img/1.jpeg')">
+  <div class="container" data-aos="fade-right">
+    <h2 class="display-4">01 烟田</h2>
+    <p class="fs-5">海拔 1200 m 云贵高原红壤，昼夜温差 15 ℃，烟叶糖分悄悄累积。</p>
+  </div>
+</section>
+
+<!-- 第3幕 采收 -->
+<section class="scene" style="background-image:url('img/2.jpg')">
+  <div class="container text-end" data-aos="fade-left">
+    <h2 class="display-4">02 采收</h2>
+    <p class="fs-5">黄金 45 天成熟窗口，手工两片一摘，保留叶脉完整。</p>
+  </div>
+</section>
+
+<!-- 第4幕 复烤 -->
+<section class="scene" style="background-image:url('img/3.jpeg')">
+  <div class="container" data-aos="flip-up">
+    <h2 class="display-4">03 复烤</h2>
+    <p class="fs-5">60 ℃ 三段式慢烤，含水率从 20% → 12.5%，香气被“唤醒”。</p>
+  </div>
+</section>
+
+<!-- 第5幕 醇化 -->
+<section class="scene" style="background-image:url('img/4.jpeg')">
+  <div class="container text-center" data-aos="zoom-out">
+    <h2 class="display-4">04 醇化</h2>
+    <p class="fs-5">恒温恒湿 24 个月，烟叶里的 300+ 芳香分子终于握手言和。</p>
+  </div>
+</section>
+
+<!-- 第6幕 切丝 -->
+<section class="scene" style="background-image:url('img/5.jpeg')">
+  <div class="container" data-aos="fade-up">
+    <h2 class="display-4">05 切丝</h2>
+    <p class="fs-5">0.8 mm 黄金宽度，误差 ±0.02 mm，燃烧速率由此锁定。</p>
+  </div>
+</section>
+
+<!-- 第7幕 加香 -->
+<section class="scene" style="background-image:url('img/6.jpeg')">
+  <div class="container text-end" data-aos="fade-down">
+    <h2 class="display-4">06 加香</h2>
+    <p class="fs-5">天然提取物 17 种，0.01 g 精度注入，让烟气更立体。</p>
+  </div>
+</section>
+
+<!-- 第8幕 卷接 -->
+<section class="scene" style="background-image:url('img/7.jpeg')">
+  <div class="container" data-aos="slide-right">
+    <h2 class="display-4">07 卷接</h2>
+    <p class="fs-5">8000 支/分钟，8 组激光检测，瑕疵自动踢出。</p>
+  </div>
+</section>
+
+<!-- 第9幕 包装 -->
+<section class="scene" style="background-image:url('img/8.png')">
+  <div class="container text-start" data-aos="slide-left">
+    <h2 class="display-4">08 包装</h2>
+    <p class="fs-5">铝箔内衬 + 激光拉线，只为锁住第一口的新鲜。</p>
+  </div>
+</section>
+
+<!-- 第10幕 致敬 -->
+<section class="scene" style="background-image:url('img/10.jpg')">
+  <div class="text-center" data-aos="zoom-in-up">
+    <h2 class="display-3">匠心不息</h2>
+    <p class="fs-4">致敬每一位卷烟匠人</p>
+    <p class="mt-5">
+      <a href="#top" class="btn btn-outline-light btn-lg">回到起点</a>
+    </p>
+  </div>
+</section>
+
+<!-- JS：Bootstrap + AOS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({offset: 120, duration: 800, once: true});</script>
+</body>
+</html>
